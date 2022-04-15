@@ -1,0 +1,671 @@
+------------
+Sep 08, 2020 (1.3.1.2) (latest version)
+------------
+Major and minor bugfixes, and an update to newest Boss Checklist version
+
+* FIXES:
+    * Probes from Tiny Destroyer will now also teleport if player teleports
+    * Soul Harvester's Talons now retract fast enough
+    * Costume Dresser is now breakable in multiplayer
+
+* CHANGES:
+    * Jellied Ale has increased effect the more modded NPCs are added by other mods. Expect even more Cute Slimes to spawn
+
+* REMOVALS:
+    * Healing Drone item (deprecated) is now fully removed
+
+* MISC:
+    * Updated boss entries to newest Boss Checklist version
+
+------------
+May 28, 2020 (1.3.1.1)
+------------
+Tweaks to things we forgot to include in the previous version
+* Spazmatism pet from [Tiny Twins](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#tiny-twins) will now be much closer to the player to resemble the original
+* All drones summoned by [Drone Controller](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Weapons#drone-controller) are now worth 1 minion slot (Missile and Heavy were 2 previously)
+
+------------
+May 15, 2020 (1.3.1)
+------------
+Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some new tiles and summoner weapons!
+
+* FIXES:
+    * Most accessories dropped from NPCs can now drop with prefixes on them
+    * Fix some pets glitching out when enemies were nearby
+    * Fix some NPCs with the slime AI that glitched into the ground
+* CHANGES:
+    * Modified the sprites for the following Items:
+        * Breath of Spazmatism
+        * Extend-o-Net
+        * Golden Extend-o-Net
+        * Origami Manual
+        * Sight of Retinazer
+        * Sigil of Last Stand
+        * Soul Harvester Wings
+        * Tome of Shadowflame Skulls
+    * Modified the sprites for the following NPCs:
+        * Blood Shark
+        * Chunky's Eye
+        * Deep Salamander
+        * Juggerllusc
+        * Meatball's Eye
+        * Whale Shark
+    * Modified the sprites for the following Pets:
+        * Chunky and Meatball
+        * Docile Demon Eye
+        * Observing Eye
+        * Tiny Twins
+    * Cute Gastropod now hostile instead of friendly
+    * Cute Slime (Overworld/Forest) spawn chance slightly reduced
+    * Cute Dungeon Slime now drops Golden Key most of the time
+    * Giant Anomalocaris spawn rate and its drops slightly increased
+    * Soul Harvester won't spawn randomly now
+        * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
+        * One per game session, so it won't clutter the inventory
+    * Config is now integrated into "Mod Configurations"
+    * Everburning Candle (and its counterparts) now only apply with 20% chance (guaranteed before)
+* ADDITIONS:
+    * Weapons
+        * [Magic Slime Sling](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Weapons#magic-slime-sling)
+            * Earlygame summoner weapon, summons up to three (more with additional minion slots) short lived magic slimes when the magic gel hits something. Can only be used horizontally
+        * [Drone Controller](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Weapons#drone-controller)
+            * Command an army of drones, aiding you in battle both offensively and defensively
+                * Basic Laser Drone
+                * Heavy Laser Drone
+                * Missile Drone
+                * Healing Drone
+                * Shield Drone
+            * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Consumables#drone-components) and then crafting the wanted drone type unlockable
+    * Enemies
+        * Cute Slimes can sometimes carry items that get dropped when killed or cought
+    * Pets
+        * Several vanilla enemies can now drop new pets
+            * [Tiny Eater of Worlds](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#tiny-eater-of-worlds)
+            * [Tiny Destroyer](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#tiny-destroyer)
+        * Several modded enemies can now be captured as pets 
+            * [Animated Tome](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#animated-tome)
+    * Pet Vanity
+        * New [Cute Slime vanity items](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pet-Vanity#available-items) have been added
+            * Cute Top Hat
+            * The staff got a new type: 'Magic'
+    * Tiles
+        * [Cute Slime Statue](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Placeable#cute-slime-statue)
+            * Spawns all the forest biome cute slimes, not catchable
+        * [Wyvern Campfire](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Placeable#wyvern-campfire)
+            * Keeps wyverns away and negates knockback from harpy feathers
+        * [Costume Dresser](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Placeable#costume-dresser)
+            * Works like the [Costume Suitcase](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pet-Vanity#how-to-use-1), saves an inventory slot
+* REMOVALS:
+    * Removed deprecated Pet Vanity items that only vary in color
+    * Removed summoning items of legacy appearance Cute Slimes  
+    * Healing Drone item is now deprecated, craft it into the unlock for the Drone Controller
+* MISC:
+    * Cute Slimes now show up as "rare creatures"
+    * Soul Harvester
+        * You can now use [Loose Dungeon Souls](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Materials#loose-dungeon-soul) while he is alive to spawn them for the Soul Harvester to eat
+        * Statue summoned NPCs don't drop souls
+        * Some loot (accessories and souls) drops more the more players are present during the fight
+
+------------
+Apr 19, 2019 (1.3.0)
+------------
+Huge update dedicated to pets, and a whole bunch of bugfixes
+
+* FIXES
+    * Toxikarp now properly spawns only in hardmode
+    * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
+    * Pets added by this mod no longer lag behind when the player's position drastically changes (e.g. teleporting)
+    * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
+    * Minions summoned by the Slime Handler Knapsack won't get stuck if summoned standing next to a wall
+    * Fixed pvp bug with empowerment flask
+    * Fixed the tooltip order of items that can have modifiers
+    * Improvements to pet and minion hitboxes
+    * Bipolar Buff now works properly (it was using the calming potion effect instead of the peace candle effect before)
+    * Massive Bundle of Balloons now gives the "summon bee when hit" buff from the Honey Balloon
+    * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
+    * Fixed Costume Suitcase bug when both left and right-clicking
+    * Added gore to enemies that didn't have any
+    * Harvester Wings now match the color of the Soul Savior armor set
+    * Mini Fishron now matches the appearance selected by its owner in Multiplayer
+
+* CHANGES
+    * Cute Slimes' sprites have been rounded out a bit, and given a better animation
+    * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pet-Vanity) for more information)
+    * Cute Slimes are now disabled from spawning naturally per default. You can now get them to spawn (or increase their spawn rate) by using the Jellied Ale potion (See [Config](https://github.com/direwolf420/AssortedCrazyThings/wiki/Config) for more information)
+    * Resprited Megalodon-related enemies and pets
+    * Reworked Slime Handler Knapsack (See ADDITIONS)
+        * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
+        * Recipe much cheaper now
+    * Increased damage of Breath of Spazmatism from 20 to 27
+    * Decreased damage of Everglow Lantern by 1x2
+    * Decreased first encounter chance of Soul Harvester from 33% to 20%
+    * Pocket Sand now craftable at a work bench instead of by hand
+    * Reworked Companion Soul recipe
+        * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet 
+variant
+    * Brain of Confusion pet is now dropped from Brain of Cthulhu, removed recipe
+
+* ADDITIONS
+    * Accessories
+        * Added [consolation prizes](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Accessories#consolation)
+            * Awarded after losing to a vanilla boss 5 times in a row
+            * 15% reduced damage taken from the boss
+            * Immunity to its debuffs while the boss is alive
+            * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
+        * Added [Crazy Bundle of Assorted Balloons](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Accessories#crazy-bundle-of-assorted-balloons)
+    * Pet Vanity
+        * Added [Knitting Set](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
+        * New [Cute Slime vanity items](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pet-Vanity#available-items) have been added
+            * Cute Bunny Ears
+            * Cute Knight's Breastplate
+            * Cute Swallowed Key
+            * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
+    * Pets
+        * [Cute Slime](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#cute-slime) roster has been increased
+            * Corrupt, Crimson, Dungeon, Ice, Illuminant, Jungle, Lava, Princess, Sand and Toxic
+            * Spawn conditions can be found [here](https://github.com/direwolf420/AssortedCrazyThings/wiki/NPCs;-Common-Entities#cute-slimes)
+        * [Ocean Slime](https://github.com/direwolf420/AssortedCrazyThings/wiki/NPCs;-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
+            * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
+        * Several vanilla enemies can now drop new pets
+            * [All vanilla bosses](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#dropped-by-bosses) except Eater of Worlds, The Destroyer, and DD2 Event ones
+            * [Baby Antlion](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#baby-antlion)
+        * Several new pets can now be crafted 
+            * [Drumstick Elemental](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#drumstick-elemental)
+            * [Possessed Goldfish](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Pets#possessed-goldfish)
+    * Consumables
+        * Added [Enhanced Hunter Potion](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Consumables#enhanced-hunter-potion)
+            * Does everything the regular Hunter Potion does, but better
+            * Shows enemies outside of your screen via an indicator
+        * Added [Jellied Ale](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Consumables#jellied-ale)
+            * Increases the spawn rate of Cute Slimes
+            * (See [NPCs: Common Entities](https://github.com/direwolf420/AssortedCrazyThings/wiki/NPCs;-Common-Entities#cute-slimes) for more information)
+    * Weapons
+        * [Slime Handler Knapsack](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Weapons#slime-handlers-knapsack) got an upgrade
+            * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
+Regular, Assorted, and Spiked Slimes
+            * Assorted Slimes are an assortment of this mods' slimes, including Joyous Slime, Meatball and new ones
+            * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
+        * Added [Plague of Toads](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Weapons#plague-of-toads)
+            * Similar to Crimson or Nimbus Rod
+            * Much weaker but can be obtained early
+
+* REMOVALS
+    * Removed these two items in favor of the Costume Suitcase that was added last update
+        * Demon Eye Contact Case
+        * Tiny Prince's Tiny Crown
+    * Removed recipes for Pet Vanity items that only vary in color
+        * Migration recipes to the new system are available
+    * Removed legacy appearance Cute Slimes
+        * In favor of the newly added ones
+        * Summoning item can be crafted back into the regular Cute Slime appearance
+
+* MISC
+    * Soul Harvester
+        * Added Dungeon Soul to the Soul Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
+        * The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
+        * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
+        * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
+    * Hovering over Chunky's/Meatball's Eye tells you to catch it with a net
+    * Added compatibility with Terraria Overhaul Mod to have the [Extendo-Net](https://github.com/direwolf420/AssortedCrazyThings/wiki/Items;-Tools#extendo-net) appear on the Quick Use selection
+
+-------------
+Mar 08, 2019 (1.2.3.0)
+-------------
+* FIXES
+	* Sigil of Emergency also spawns a helper soul when damaged by a hostile projectile
+	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
+	* Everhallowed Lantern works as expected when used in pre-HM
+	* Pet Vanity now properly syncs in multiplayer
+	* Pet Vanity now properly aligns in the rare cases it didn't
+	* Empowering Flask buff now applies to already summoned minions
+	* Adjusted many things behind the scenes to make stuff work better
+	* Strange Slime now spawns in one of four variations as intended
+	* Improved Dungeon Soul spawning during the Harvester boss fight, as well as the conversion from inert to awakened when killed
+	* Fixed unexpected PvP bug with candle accessories; will not apply debuffs on enemy players
+
+* CHANGES
+	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime"
+	* Cute Slime enemies and Cute Slime pets look 1:1 when next to one another now
+	* Flying Spider is now smaller and less horrifying
+		* It's still the stuff of nightmares though
+	* Everhallowed Lantern has a new UI for picking which soul you wish to summon
+		* Right Click while the Everhallowed Lantern is selected to see all possible minions
+		* Minions you can not use will tell you how to unlock them
+	* Pet vanity items that changed the entire sprite have rolled into one new item; Costume Suitcase
+		* Previous items associated with the above pets are no longer craftable
+		* You may craft those that you still have into the new Costume Suitcase
+	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern (30% damage increase)
+	* Increased jump height of Harvester's first stage
+	* Soul of Sight minion summoned by the Everhallowed Lantern now has increased invincibility frame length by 40%, but causes the 'Cursed Inferno' twice as often
+	* Stone Soldier health reduced by 50% and spawn rate reduced by 20%
+
+* ADDITIONS
+	* Configuration File
+		* Added a config file found in your "ModLoader/Mod Configs/" folder
+			* You can disable or enable certain content here
+			* Read the Wiki entry for more information
+	* Pet Vanity
+		* Added Costume Suitcase, an item that lets you pick appearances for any eligible pet from this mod
+			* Crafted at any Anvil with Iron Bar x10 + Silk x50
+			* Can also be crafted using one of the previous pet vanity items
+		* Added new appearances to several pets, found when using the Costume Suitcase
+			* Abeemination
+			* Cursed Skull
+			* Docile Demon Eye
+			* Lil' Wraps
+			* Mini Fishron
+			* Personal Moon
+			* Pigronata
+			* Queen Larva
+			* Vampire Bat
+			* Young Harpy
+			* Young Wyvern
+		* Added new costumes for Cute Slimes
+			* Cute Knight Helmet
+			* Cute Knight Shield
+			* Cute Knight Sword
+			* Cute Knight Wizard Hat
+			* Cute Paladin's Mace
+			* Cute Spartan's Spear
+	* Pets
+		* Several modded enemies can now be captured as pets
+			* Chunky
+			* Fairy Slime
+			* Horned Slime
+			* Joyous Slime
+			* Meatball
+			* Ocean Slime
+			* Sting Slime (both colors)
+			* Turtle Slime
+		* Several vanilla enemies can now drop new pets
+			* Any Mummy can drop Gilded Coffin
+			* Duke Fishron drops Soggy Fish Cake
+			* King Slime drops Bottled Prince Slime
+			* Illuminant Slime drops Bottled Illuminant Slime
+			* Rainbow Slime drops Bottled Rainbow Slime
+			* Wall of Flesh drops Wall Fragment
+		* Several new pets can now be crafted
+			* Bottled Moon, a miniature version of your world's current moon
+				* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
+			* Bottled Sun, a miniature version of your world's current sun
+				* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
+			* Bottled Sun and Moon, a combination of both the Bottled Moon and Bottled Sun
+				* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
+			* Healing Drone, a light pet which heals you for 0.75 HP/s when under 50% health
+				* Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
+	* Weapons
+		* Added Guide Voodoorang, a boomerang version of the Guide Voodoo Doll
+			* Crafted at a Demon Altar with Guide Voodoo Doll x1
+			* Functions as a normal boomerang
+			* Functions as a normal Guide Voodoo Doll when it touches lava
+				* The item stays in your inventory, but the projectile disappears rather than returning to you
+	* Vanity Armor
+		* Added Pretty Mask
+			* Crafted at a Loom with Silk x50 + Feather x1
+			* 'Goes well with a red scarf, red gloves, red boots, and your birthday suit'
+
+* REMOVALS
+	* Removed all instances of Unconscious Demon Eye pets and items
+	* Removed crafting recipes for the following items:
+		* Demon Eye Contact Case
+		* Tiny Prince's Tiny Crown
+	* The following content will be removed in the next update:
+		* Demon Eye Contact Case
+		* Tiny Prince's Tiny Crown
+
+* MISC
+	* Updated the wiki found on our Github
+	* Homepage is now our Github repository
+		* The wiki's homepage has a link to our thread on the Terraria forums, if you need to report issues
+	* You can now report issues ingame if you have "Mod Helpers" installed
+
+-------------
+Feb 08, 2019 (1.2.2.0 + 1.2.2.1)
+-------------
+We actually did a lot more than we planned for this update, as it was originally just going to be a small update. That clearly didn't happen! We may have missed some things on the changelog, but rest assured that nothing was broken (hopefully)!
+* FIXES
+	* Adjusted names and tooltips so that they say the correct things
+	* Crystal Serpent (NPC) now properly drops the Crystal Serpent weapon
+	* Spawned Companion Soul from the Sigil of Emergency now despawns properly on player death
+	* Soul Harvester now despawns if all players die while in his first two forms
+	* Soul Harvester now does not scale in size in conjunction with the mod "Prefixes For Enemies"
+
+* CHANGES
+	* ACCESSORIES
+		* Updated Tooltips for accessories dropped by Soul Harvester
+		* Halved summon damage increase of Sigil of Emergency
+
+	* ARMOR
+		* Updated Soul Harvester Mask sprite
+
+	* NPCS
+		* Bladetongue received a sprite update
+			* Now looks cute(?)
+		* Bloated Bait Thief received a minor sprite update
+		* Bloated Bait Thief now flees when the player enters the water near it
+		* Cute Slime NPCs received a minor sprite update
+		* Stone Soldier received a minor overhaul
+			* Now attacks while moving rather than stopping to swing
+			* Attack damage reduced to balance his new mobility
+			* Now capable of jumping
+			* Gets stuck far less often
+		* Toxikarp received a sprite update
+
+	* CONSUMABLES
+		* Empowerment Flask no longer resets if you avoid damage via Titanium Armor
+
+	* PETS
+		* Cute Christmas Hat received a sprite update
+			* Also matches the Cute Slime it fits on
+		* Cute Crowns, both Gold and Platinum, recevied a minor sprite update
+			* Also matches the Cute Slime it fits on
+		* Cute Slime Pets received a minor sprite update
+			* This allows for easier customization for Cute Slime accessories
+		* Unconscious Demon Eye (Red, Eye) renamed to Docile Demon Eye
+		* Unconscious Demon Eye pets' recipes removed
+			* They will be phased out in the future, see Additions below
+		* Unconscious Demon Eye pets now craft into Docile Demon Eye, so please swap over when you can
+			* They will be phased out in the future, see Additions below
+		* Young Wyvern animations updated
+			* Now runs on the ground with you instead of flying all the time
+
+	* PET ACCESSORIES
+		* All pet accessories now show tooltips that explain where the item is equipped
+		* Legacy appearance for Cute Slimes will no longer show accessories
+			* This is due to how the accessories are designed around the new slimes instead
+		
+* ADDITIONS
+	* Added Companion Soul
+		* Pet version of the Light Pet, allowing you to have two souls follow you now
+		* Same crafting recipe as the light pet
+	* Added Everhallowed Lantern
+		* 28 summon damage (Default)
+		* Extremely weak knockback (Default)
+		* Uses 10 mana
+		* Summons a Soul to fight for you
+		* Right click to cycle through available forms
+		* Fight mechanical bosses to unlock new minions
+			* Freed : Default, as strong as two of Everglow Lantern's minions
+			* Might : Post-Destroyer, highest damage and knockback
+			* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
+			* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
+		* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+	* Added Green Thumb, a consolation prize for losing to Plantera too often
+		* 15% reduced damage taken from Plantera
+		* Immunity to poison while Plantera is alive
+		* 'git gud'
+		* Awarded after losing to Plantera 5 times in a row
+	* Added Harvester Wings
+		* Allows flight and slowfall
+		* Increases your max number of minions
+			* One extra minion
+		* 5% increased summon damage
+		* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + Freed Dungeon Soul x10 + Desiccated Leather x2
+	* Added Legendary Wooden Sword
+		* Same stats as Iron Shortsword
+		* Weak weapon that drops from false sword shrines
+		* Joke weapon
+	* Added True Legendary Wooden Sword
+		* Same stats as Cobalt Sword
+		* Fires an arcing projectile that's pretty weak
+		* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
+		* Joke weapon
+	* Added Slime Handler's Knapsack
+		* 36 summon damage
+		* Weak knockback
+		* Uses 10 mana
+		* Summons a friendly Slime from your Knapsack to fight for you
+			* 17 possible slimes with both spiked and non-spiked variants
+		* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+	* Added Soul Savior Garb armor set
+		* Hardmode armor crafted post-Plantera
+		* Set Bonus: Reflects contact damage based on the number of total available minion slots and your minion damage increase
+	* Added Slime Beacon
+		* Placeable object that activates the Slime Rain background
+		* Sold by Party Girl after defeating King Slime
+	* Added Demon Eye Contact Case
+		* Use to switch your Docile Demon Eye pet's appearance
+			* Cycles through twelve appearances
+			* Unconscious Demon Eye pets will be removed in the next build
+			* Make sure to switch over to Docile Demon Eye before then
+		* Recipe: Crafted at any Anvil with Lens x11
+	* Added Tiny Prince's Tiny Crown
+		* Use it to add or remove a crown from your Lifelike Mechanical Frog
+		* Recipe: Crafted at any Anvil with Gold Bar x1
+	* Added Abeemination
+		* A cute little Abeemination pet that follows you around
+		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+	* Added Pigronata pet
+		* A pigronata you chose not to bust
+		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+	* Added Queen Larva
+		* A tiny Queen Bee larva that happily follows behind you
+		* Drops from Queen Bee on any difficulty
+	* Added Cobballoon
+		* Vanity accessory
+		* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
+	* Added gore to several enemies
+		* Giant Golden Grasshopper
+		* Giant Grasshopper
+		* Soul Harvester
+		* Stone Soldier
+		* Unfortunate Delver
+		* Walking Chest
+		* Walking Tombstone
+
+* REMOVALS
+	* Baby Ocram no longer has a crafting recipe
+
+-------------
+Jan 17, 2019 (1.2.1.2)
+-------------
+* FIXES
+	* Removed a debug text line that pops up under certain conditions
+	* Dust from the Everburning candle accessories now shows up properly in multiplayer
+
+* CHANGES
+	* Empowerment Flask duration increased by 33%
+
+-------------
+Jan 16, 2019 (1.2.1.1)
+-------------
+* FIXES
+	* Small fixes to Soul Harvester
+
+* ADDITIONS
+	* Added support for Boss Checklist
+		* Soul Harvester shows up as a Miniboss
+
+-------------
+Jan 15, 2019 (1.2.1)
+-------------
+Major Content Update #2
+Hours upon hours have gone into making this update between the two devs, and the results are in; this is a big update!
+
+* FIXES
+	* Simplified Contents for ease of reading
+		* Expanded slightly upon certain criteria
+		* Consolidated enemies and pets with multiple similar appearances
+	* Fixed Stone Soldier's hitbox
+	* Cute Rainbow Slime texture issues fixed
+	* Lots of code cleanup
+	* Massive File size reduction
+		* Smaller filesize, same great quality
+	
+* CHANGES
+	* Many items' sell values updated
+		* Sell values reflect an additive value based on the prices of the combined items
+		* Items that are not the result of combinations tend to be cheap, as to avoid giving the player an unfair amount early on
+	* Anomalous Wings now act like Flippers, but with the added benefit of slowfall and uninhibited movement in water
+	* Chunky and Meatball NPCs spawn more often
+	* Chunky and Meatball (Pet) now spawns both named eyes as separate entities
+		* No more red string of fate
+	* Cute Slime sprites updated
+	* Cute Slime spawn rate halved
+	* Juggerllusc has received a minor overhaul
+		* Stats redistributed, now much less annoying
+		* Can drop Flippers and Diving Helmet instead of Purple Mucos
+	* Stone Soldier slightly upgraded
+		* Drops a gem based on the color of its eyes
+			* Does not include Amber
+		* The deeper you go, the rarer the gems
+			* Amethyst is most common, Diamond is rarest
+	* Bipolar Candle in a Balloon now has a buff icon to let you know it's working
+		* It still doesn't actually do anything
+			* This is a feature
+				* Seriously
+
+* ADDITONS
+	* Accessories:
+		* Everburning Candelabra, a combination of all four Everburning Candle accessories
+		* Sigil of Emergency, an accessory that gives you an extra minion slot and spawns a temporary minion when at critically low health
+		* Sigil of Pain Suppression, an accessory that gives you increased defense and rapid health regeneration when at critically low health
+			* Has a cooldown of 10 minutes, reflected in its tooltip after activated
+		* Sigil of Retreat, an accessory that sends you home with 100 health when you would have died
+			* Has a cooldown of 10 minutes, reflected in its tooltip after activated
+		* Sigil of Last Stand, a combination of Sigil of Pain Suppression and Sigil of Retreat
+			* Shares the same cooldowns as both material items
+			
+	* Armor:
+		* Soul Harvester Mask, a boss mask that drops from Soul Harvester
+	
+	* Tools:
+		* Extendo*Net, a bug net capable of reaching much farther at the cost of slower speed
+		* Golden Extendo*Net, a golden bug net capable of reaching much farther at the cost of slower speed
+		
+	* Pet Accessories:
+		* Vanity items can be crafted for your Cute Slime pets
+			* All items are crafted at a Loom with 15 Silk
+		* A whole bunch of them; read the Contents to see all of the available vanity items
+			
+	* Pets:
+		* Companion Soul, a calm soul that lights the area around you
+		* Bottled Slime, newly sprited versions of the Cute Slime pets
+			* You can swap between their old and new appearances at a Solidifier
+		* Goblet Battle Standard, summoning a tiny goblin that eagerly follows you
+		* Unconscious Laser Eye, a new set of pet Demon Eyes based on Retinamini
+			* Comes in Red, Green, and Purple variants
+		
+	* Potions:
+		* Empowerment Flask, a flask that increases your damage dealt over time as you avoid taking damage
+			* Taking damage resets the effect, but not its timer
+	
+	* Weapons:
+		* Pocket Sand, a thrown clump of sand that often confuses would*be attackers
+		
+	* Misc:
+		* Loose Dungeon Soul, Dungeon Souls captured with a net during the Soul Harvester encounter
+		* Freed Dungeon Soul, Dungeon Souls captured with a net that are expelled from Soul Harvester upon defeating it
+		* Desiccated Leather, chunks of disgusting green leather dropped by Soul Harvester
+		* Idol Of Decay, used to manually summon Soul Harvester in its first stage
+			* Must be used in the Dungeon
+		
+	* NPCs:
+		* Soul Harvester, a new mini boss in the Dungeon
+			* Starts off invincible, and throws bones at you to deter you from bothering it
+			* Killing nearby enemies releases Loose Dungeon Soul that Soul Harvester will seek out and devour
+			* After eating a total of 15 souls, it becomes a Mini Boss
+			* Defeat it to earn Desiccated Leather and Freed Dungeon Soul
+		* Bladetongue, a fish that spawns in Hardmode Crimson water that drops the weapon of the same name
+		* Crystal Serpent, a fish that spawns in Hardmode Hallow water that drops the weapon of the same name
+		* Laser Eye, a new set of Demon Eyes that begin spawning after The Twins have been defeated
+		* Toxikarp, a fish that spawns in Hardmode Corruption water that drops the weapon of the same name
+		
+-------------
+Dec 02, 2018 (1.1.0)
+-------------
+* NEWS:
+   * Teamed up with the dev of ItemMagnetPlus!
+     * All the new coding is thanks to him!
+   * Due to changes in code, all previously obtained items are now obsolete.
+     * You'll need to reobtain all the stuff you previously found.
+     * This is for a better future.
+   * Due to changes in code, the current version 1.1 will be the last update.
+     * You will need to download a newer mod with the same name in the future.
+     * You can stay on version 1.1, but I greatly suggest downloading the future update as well.
+     * This change is to help my coder do things easier on his end. My coding was...atrocious.
+   * Major changes to various things!
+     * I probably missed something, but know that there's a lot of changes for the better!
+
+* ADDITIONS:
+   * Foldfish boss implemented!
+     * Spawned by using an Origami Manual, dropped uncommonly by Animated Tome.
+     * Drops two vanity items; Origami Hat and Origami Crane.
+     * It's a joke boss based on a typo during discussions while working on coding.
+   * Breath of Spazmatism implemented!
+   * Sight of Retinazer implemented!
+   * Chunky's Eye, an NPC that spawns from Chunky when it is defeated! Catch it with a net!
+   * Meatball's Eye, an NPC that spawns from Meatball when it is defeated! Catch it with a net!
+   * Cute Christmas Slime, a seasonal Cute Slime with a ribbon with a matching pet! Catch it with a net!
+   * Cute Gastropod, a harmless new addition to the Hallow with a matching pet! Catch it with a net!
+   * Young Harpy, a harmless new addition to the Sky with a matching pet! Catch it with a net!
+   * Megalodon pets! Defeat each Megalodon for a pet!
+
+* CHANGES:
+   * Animated Tome overhauled
+     * Spawn rate fixed, only two Tome NPCs now
+     * One tome changes color every time it spawns, rather than a bunch of recolored NPCs
+     * Both tomes give off sparkles as they fly
+       * Animated Tome has cloudy blue sparkles
+       * Animated Spell Tome has more subdued golden sparkles
+   * Bass and Cloudfish now attempt to flee when you enter the water
+   * Walking Chest and Walking Tombstones actually walk at night now.
+   * All variants of Demon Eye are now affected by the Demon Eye Banner
+   * Mini Ocram overhauled.
+     * Announces when it spawns
+     * Now fires Demon Scythes, and attacks through walls
+     * Has an after image effect
+   * Deep Salamander now attacks faster
+   * Little Megalodon overhauled
+     * Announces when it spawns
+     * Stats redone to not be so unreasonable
+     * Hitbox reduced as to not telepathically kill you
+     * Now drops a Small Megalodon Tooth, which summons a cute little shark that follows you
+   * Megalodon overhauled
+     * Announces when it spawns
+     * Stats redone to not be so unreasonable
+     * Moves Slower than other sharks
+     * Hitbox reduced as to not telepathically kill you
+     * Now drops a Large Megalodon Tooth, which summons a cute "tiny" Megalodon that follows you
+   * Everburning Candle accessories now show dust when used with many weapons
+     * There are some weapons that don't show dust, but the debuffs will still be applied normally
+     * Vanilla examples include Minishark, Chlorophyte Shotbow, and Vampire Knives
+   * Breath of Spazmatism finally working
+     * Fires MUCH faster than a regular flamethrower
+     * 33% chance to not consume ammo. You'll run out very fast otherwise
+     * Uses Gel as ammo
+   * Infinity Rocket doesn't always destroy tiles when used
+     * Snowman Cannon is an exception, as it destroys blocks by default
+   * Major code cleanup
+     * I got slapped on the wrist for my poor naming convention
+   * Fixed some typos
+   
+-------------
+Nov 26, 2018 (1.0.1.6 and previous)
+-------------
+* ADDITIONS:
+	* Bass, harmless critter, town water. Drops Bass.
+	* Lil' Reaver, weak ocean enemy. Very rarely drops Reaver Shark.
+	* Lil' Sawtooth, weak ocean enemy. Very rarely drops Sawtooth Shark.
+	* Lil' Whale, weak ocean enemy.
+	* Little Megalodon, a much bigger shark. Hits much harder than a shark. Very rare spawn.
+	* Megalodon, a much bigger Little Megalodon. WILL kill you if it catches you. EXTREMELY rare spawn.
+	* Young Wyvern, crafted from a Wyverntail at any Workbench.
+	* Everburning Candle, causes all player damage to also inflict fire damage.
+	* Everburning Cursed Candle, causes all player damage to also inflict cursed fire damage.
+	* Everfrozen Candle, causes all player damage to also inflict frostburn damage.
+	* Everburning Shadow Candle, causes all player damage to also inflict shadowflame damage.
+* CHANGES:
+	* Whale Shark damage reduced to 0. They're gentle in real life, after all.
+	* Whale Shark now has gore that matches its appearance.
+	* Enemy spawn rates reduced, as they were too common.
+* IN DEVELOPMENT:
+	* Cute Gastropod.
+	* Cute Harpy.
+	* Breath of Spazmatism. Flamethrower coding still baffles me.
+	* Sight of Retinazer. It's basically done, but I want it to release with Breath of Spasmatism.
+	
+-------------
+Nov 20, 2018 (0.0.0.1)
+-------------
+Mod Released!
